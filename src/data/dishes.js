@@ -360,14 +360,7 @@ export const DISHES = [
     image: new URL('../assets/dishes/peppers.jpg', import.meta.url).href
   },
 
-  {
-    id: 'dp-039',
-    name: 'Black Pepper Tiramisu',
-    description: 'Espresso-soaked layers with mascarpone and a subtle black pepper lift.',
-    price: 119,
-    rating: 4.8,
-    category: 'Desserts',
-    image: '/src/assets/dishes/tiramisu.jpg'
-  },
 ];
+
+
 
